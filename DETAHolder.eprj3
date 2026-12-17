@@ -1,0 +1,145 @@
+{
+  "name": "DETAHolder",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-12 11:33:22",
+  "updated_at": "2026-12-12 11:33:22",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "a099bd0754ee7709",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "cb23d736d8efd5bd": {
+        "uuid": "cb23d736d8efd5bd",
+        "title": "Board1",
+        "zIndex": 1
+      },
+      "59965e1865fce0d1": {
+        "uuid": "59965e1865fce0d1",
+        "title": "FDI_DETA_LDO",
+        "zIndex": -1
+      }
+    },
+    "schematics": {
+      "5380539898967691": {
+        "uuid": "5380539898967691",
+        "name": "DETA_FPC_版本底板",
+        "board": "59965e1865fce0d1",
+        "source": "",
+        "version": "1797047163683",
+        "updateTime": 1797047163683
+      },
+      "c5de05538c53b7b0": {
+        "uuid": "c5de05538c53b7b0",
+        "name": "Schematic1",
+        "board": "cb23d736d8efd5bd",
+        "source": "",
+        "version": "1797492674789",
+        "updateTime": 1797492674789
+      }
+    },
+    "sheets": {
+      "488248cc08d032a0": {
+        "uuid": "488248cc08d032a0",
+        "title": "FDI_DETA_LDO",
+        "schematic_uuid": "5380539898967691",
+        "zIndex": 1,
+        "source": "",
+        "version": "1797046619159",
+        "updateTime": 1797046622456
+      },
+      "833ab1037c5a22be": {
+        "uuid": "833ab1037c5a22be",
+        "title": "FDI_DETA_MAIN",
+        "schematic_uuid": "5380539898967691",
+        "zIndex": 2,
+        "source": "",
+        "version": "1797047163683",
+        "updateTime": 1797047163683
+      },
+      "3e3af5c2b6c96784": {
+        "uuid": "3e3af5c2b6c96784",
+        "title": "FDI_DETA_USB",
+        "schematic_uuid": "5380539898967691",
+        "zIndex": 3,
+        "source": "",
+        "version": "1797046619159",
+        "updateTime": 1797046622456
+      },
+      "8326ac3b8087ab40": {
+        "uuid": "8326ac3b8087ab40",
+        "title": "P1",
+        "schematic_uuid": "c5de05538c53b7b0",
+        "zIndex": 1,
+        "source": "",
+        "version": "1797492674789",
+        "updateTime": 1797492674789
+      }
+    },
+    "pcbs": {
+      "eec8b7a81f495050": {
+        "uuid": "eec8b7a81f495050",
+        "title": "DETA20_30_EVB_20231128",
+        "board": "59965e1865fce0d1",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1797491862885",
+        "updateTime": 1797491862885
+      },
+      "9e86bba38286dc94": {
+        "uuid": "9e86bba38286dc94",
+        "title": "PCB1",
+        "board": "cb23d736d8efd5bd",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1797492852022",
+        "updateTime": 1797492852022
+      }
+    },
+    "panels": {
+      "c9909af9df4a6258": {
+        "uuid": "c9909af9df4a6258",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "a099bd0754ee7709",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}
